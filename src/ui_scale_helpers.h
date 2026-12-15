@@ -13,9 +13,10 @@ void refreshWaterPressureScaleBand(float water_low_threshold);
 inline constexpr int RPM_DOT_LUT_COUNT = 200;
 inline constexpr int RPM_DOT_START_ANGLE_DEG = 135;
 inline constexpr int RPM_DOT_SWEEP_ANGLE_DEG = 270;
-inline constexpr int RPM_DOT_CENTER_X = 198;
-inline constexpr int RPM_DOT_CENTER_Y = 200;
-inline constexpr int RPM_DOT_RADIUS = 175; // tune this after visual testing on the real display
+// Scale at (0, 5), size 545x545: LVGL uses the smaller dimension for its round center.
+inline constexpr int RPM_DOT_CENTER_X = 272;
+inline constexpr int RPM_DOT_CENTER_Y = 277;
+inline constexpr int RPM_DOT_RADIUS = 252; // scale radius 272 minus the existing 20-pixel inset
 inline constexpr int RPM_DOT_HALF_SIZE = 12; // half of img_rpm_dot's 24x24 size
 
 // Smoothing of the dot's on-screen travel toward the latest received RPM.
